@@ -94,3 +94,25 @@ If you want to play a 19x19 game, you should download some network from the [SAI
 If you want to play a 9x9 game, a strong network is available [here](http://sai.unich.it/networks/94619dea457de054503cec030269ce842c47055ba51e96db8fee841dfbaf05f9.gz) and remember that you have to compile SAI with modified config file.
 
 Then you will have to learn to play with a [[text interface|Playing with a text interface]] or to [[add SAI engine|Adding SAI engine to GUI program]] to [Sabaki](https://sabaki.yichuanshen.de/) or similar GUI.
+
+# macOS
+
+We lack macOS expertise, but [Leela-Zero instructions](https://github.com/leela-zero/leela-zero#example-of-compiling---macos) should work equally well for SAI. We report them here for completeness:
+
+```
+# Clone github repo
+git clone https://github.com/leela-zero/leela-zero
+cd leela-zero
+git submodule update --init --recursive
+
+# Install build dependencies
+brew install boost cmake zlib
+
+# Use a stand alone build directory to keep source dir clean
+mkdir build && cd build
+
+# Compile leelaz and autogtp in build subdirectory with cmake
+cmake ..
+cmake --build .
+```
+Please have a look to the Linux instructions above for changing board size and on how to test. The test program should not work for SAI.
