@@ -5,7 +5,7 @@ We provide some Windows executables at the [releases](https://github.com/sai-dev
 
 The executables are inside zip files, together with the required libraries, a strong network for 9x9 SAI and some small scripts for your ease.
 
-You should decompress the zip file you downloaded in a dedicated directory and take note of its path. If are not an expert user, maybe the easiest way is to decompress the contents of the zip file in a directory `C:\sai`. We will suppose that here.
+You should decompress the zip file you downloaded in a dedicated directory and take note of its path. If are not an expert user, maybe the easiest way is to decompress the contents of the zip file in a directory `C:\sai`. We will work on this assumption.
 
 You will find three useful executables inside the zip file:
 * `leelaz.exe` is the main program with SAI engine for 19x19 games
