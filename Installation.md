@@ -17,7 +17,7 @@ You will find three useful executables inside the zip file:
 These programs can be called by the command line. To access the command line run the `cmd` program that comes with Windows and at the command prompt give the commands
 
       C:
-      cd sai
+      cd \sai
 
 Now you should be in the correct directory, and for example invoking
 
