@@ -31,15 +31,7 @@ If you want to play a 19x19 game, you should download some network from the [SAI
 
     leelaz -w <yournetworkfile>.gz --noponder -p 0 -v 1000
 
-When you are playing with a go engine from its console interface, as in this case, there are a handful of standard commands that you may want to try. (More information [here](https://www.lysator.liu.se/~gunnar/gtp/)). For example
-
-    play b c3
-    genmove w
-    go
-    komi -10.5
-    list_commands
-    exit
-
+Then you will have to learn to play with a [[text interface|Playing with a text interface]] or to [[add SAI engine|Adding SAI engine to GUI program]] to [Sabaki](https://sabaki.yichuanshen.de/) or similar GUI.
 
 # Linux
 We do not provide Linux binaries; instead you will have to compile them on your own.
@@ -101,13 +93,4 @@ If you want to play a 19x19 game, you should download some network from the [SAI
 
 If you want to play a 9x9 game, a strong network is available [here](http://sai.unich.it/networks/94619dea457de054503cec030269ce842c47055ba51e96db8fee841dfbaf05f9.gz) and remember that you have to compile SAI with modified config file.
 
-Then [[text interface]]
-
-When you are playing with a go engine from its console interface, as in this case, there are a handful of standard commands that you may want to try. (More information [here](https://www.lysator.liu.se/~gunnar/gtp/)). For example
-
-    play b c3
-    genmove w
-    go
-    komi -10.5
-    list_commands
-    exit
+Then you will have to learn to play with a [[text interface|Playing with a text interface]] or to [[add SAI engine|Adding SAI engine to GUI program]] to [Sabaki](https://sabaki.yichuanshen.de/) or similar GUI.
