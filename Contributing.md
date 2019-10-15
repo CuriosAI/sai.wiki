@@ -8,8 +8,8 @@ To help the collective effort, you could put your PC up to play games for our se
 
 The games that need to be played come in two kinds: 
 
-* self-plays, which are used to train new networks
-* matches, which are used to evaluate new networks
+* **self-plays**, which are used to train new networks
+* **matches**, which are used to evaluate new networks
 
 The self-plays are visible from the [SAI page](http://sai.unich.it/) by following the link "[self-play games](http://sai.unich.it/self-plays)" above the plot.
 
