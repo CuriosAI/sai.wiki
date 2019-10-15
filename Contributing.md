@@ -6,6 +6,8 @@ The first one is the resource-critical step, so we want to do it in a distribute
 
 To help the collective effort, you could put your PC up to play games for our server. If you have a powerful computer, you may probably spare part of its resources without feeling differences in your daily use.
 
+## Contributed games
+
 The games that need to be played come in two kinds: 
 
 * **self-plays**, which are used to train new networks
