@@ -16,6 +16,6 @@ The self-plays are visible from the [SAI page](http://sai.unich.it/) by followin
 The matches are visible by following each one of the links "VS" in the "Test Matches" table, just below the plot to the right.
 
 To help us you will need to 
-1. get [[credentials|Client registration]] for your computer,
+1. get [[credentials|Client registration]] for your computer(s),
 2. [[install|Installation]] the program,
 3. start the [[client|Client-server communication]]
