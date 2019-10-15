@@ -25,7 +25,20 @@ Now you should be in the correct directory, and for example invoking
 
 should show SAI help.
 
-From here you can [[Play from a text interface]]. For example invoking the script `sai.bat` will immediately load SAI 9x9 with a strong network.
+From here you can play from a text interface. For example invoking the script `sai.bat` will immediately load SAI 9x9 with a strong network.
+
+If you want to play a 19x19 game, you should download some network from the [SAI page](http://sai.unich.it/), put it in the same directory `C:\sai` and then call the main program with suitable options. For example
+
+    leelaz -w <yournetworkfile>.gz --noponder -p 0 -v 1000
+
+When you are playing with a go engine from its console interface, as in this case, there are a handful of standard commands that you may want to try. (More information [here](https://www.lysator.liu.se/~gunnar/gtp/)). For example
+
+    play b c3
+    genmove w
+    go
+    komi -10.5
+    list_commands
+    exit
 
 
 # Linux
@@ -80,4 +93,21 @@ The tests are also compiled, but they should not work for SAI. To test the progr
 
 This should show SAI help.
 
-From here you can [[Play from a text interface]].
+From here you can play from a text interface. 
+
+If you want to play a 19x19 game, you should download some network from the [SAI page](http://sai.unich.it/), put it in the same directory `sai/build` and then call the main program with suitable options. For example
+
+    ./leelaz -w <yournetworkfile>.gz --noponder -p 0 -v 1000
+
+If you want to play a 9x9 game, a strong network is available [here](http://sai.unich.it/networks/94619dea457de054503cec030269ce842c47055ba51e96db8fee841dfbaf05f9.gz) and remember that you have to compile SAI with modified config file.
+
+Then [[text interface]]
+
+When you are playing with a go engine from its console interface, as in this case, there are a handful of standard commands that you may want to try. (More information [here](https://www.lysator.liu.se/~gunnar/gtp/)). For example
+
+    play b c3
+    genmove w
+    go
+    komi -10.5
+    list_commands
+    exit
