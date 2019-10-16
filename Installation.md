@@ -77,7 +77,7 @@ or you may want to compile for CPU only, by adding near the beginning a line
 
        cmake --build .
 
-Finally, you will find `leelaz` executable in `sai/build` and `autogtp` executable in `sai/buid/autogtp`
+Finally, you will find `leelaz` executable in `sai/build` and `autogtp` executable in `sai/build/autogtp`
 
 The tests are also compiled, but they should not work for SAI. To test the program, try
 
