@@ -2,20 +2,29 @@ _draft_
 
 
 
-SAI learning pipeline is different from the one chosen for Leela Zero.
+SAI learning pipeline is different from Leela Zero.
 
-The latter was based on AlphaGo Zero paper, while the former is more similar to what is described in AlphaZero paper.
+Leela Zero is based on AlphaGo Zero paper, while SAI follows a modification of what is described in AlphaZero paper.
 
-We perform a fast-paced cycle.
+The main difference is that in AlphaGo Zero paper and in Leela Zero project, there is **gating**, meaning that a newly trained network is promoted to **best network** and hence to do self-play games, only if there is some statistical evidence that it is an improvement over the previous one. To be more precise, a 400-games match is performed, and if the wins are at least 55% (a 2σ deviation from fair coin tossing), then the net is immediately promoted.
 
-1. gen=0, current_net=random, n=1
-2. current_net plays 2560 whole self-play games, with variable komi, distributed according to current_net evaluation of the starting position where the goban is empty
-3. current_net starts playing branches of self-play games
-4. when the game count reaches 3072 games, training starts, based on all the available self-plays of the last n generations
-5. during training, a variable number of networks are generated (currently, 10 networks at 2000 training steps one from the other)
-6. test matches are added between the new networks and current_net. These matches can be identified because they are 50 games long
-7. let chosen_net be the network which performs best against current_net
-8. current_net continues playing branches of self-play games
-9. when the game count reaches 3840 games, test matches are added between recent networks (the one promoted at generations gen-1, gen-2, gen-5, gen-8, gen-11) and chosen_net, to get a more precise evaluation of chosen_net Elo. These matches can be identified because they are 40 games long
-10. if gen % 4 == 0, test matches are added between the networks in the panel and chosen_net, to get a more precise evaluation of chosen_net Elo. These matches can be identified because they are 30 games long
-11. gen++, current_net=chosen_net, if reasonable: n++, goto 2.
+In AlphaZero paper there is no gating: **training is continuous**, on a moving buffer of 250000 games, and every 1000 training steps a new network is produced, immediately promoted, and put to play 25000 games.
+
+In our experimental runs with 7x7 and 9x9 SAI, we saw that the second approach is indeed quite robust, even if without gating some oscillations of strength can be observed. In the end we settled with something in between: we follow AlphaZero approach, but at each step we train a small number of networks and **promote the one that performs best** against the previously playing network, even if the wins are less than 50%. These promotion matches consist of a small number of games, much less than 400; in fact the aim is not to choose the best candidate, but just to avoid the very bad ones, to ensure robustness.
+
+SAI pipeline cycle is faster than AlphaZero, because we don't have huge resources, and we want to be as efficient as possible, by doing smaller intermediate steps, while checking progress.
+
+The cycle is as follows.
+
+1. `gen=0`, `current_net=random`, `n=1`;
+2. `current_net` plays **2560** whole self-play games, with variable komi, distributed according to `current_net` [[evaluation|Evaluation of fair komi]];
+3. `current_net` starts playing **branches** of self-play games, from random positions of previous games;
+4. when the game count reaches **3072** self-play games, **training starts**, based on the self-plays games of the last `n` generations;
+5. during training, a variable number of **candidate networks** are generated (currently, 10 networks at 2000 training steps one from the other);
+6. as soon as candidates are available, **promotion matches** are added between the new candidate networks and `current_net`. These matches can be identified because they are **50** games long;
+7. when promotion matches end, the best candidate network is identified; denote it by `chosen_net`;
+8. `current_net` finishes playing branches of self-play games until count reaches **3840**;
+9. **reference matches** are added between several recent networks (the ones promoted at generations `gen-k`, with `k` in `{1, 2, 5, 8, 11}`) and `chosen_net`, to get a more precise evaluation of `chosen_net` Elo. These matches can be identified because they are **40** games long;
+10. if `gen` is a multiple of 4, **panel matches** are added between the 16 networks in the [[panel|Panel of reference networks]] and `chosen_net`, again to get an even more precise evaluation of `chosen_net` Elo. These matches can be identified because they are **30** games long;
+11. `gen++`, `current_net=chosen_net`, if [[reasonable|Generations for training]] then `n++`;
+12. go to step 2;
