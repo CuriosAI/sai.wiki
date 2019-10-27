@@ -5,3 +5,4 @@ Here you will find information about everything.
 * [[Installation]]
 * [[Contributing]]
 * [[Progress]]
+* [[Features]]
