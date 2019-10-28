@@ -10,8 +10,8 @@ The executables are inside zip files, together with the required libraries, a st
 You should decompress the zip file you downloaded in a dedicated directory and take note of its path. If are not an expert user, maybe the easiest way is to decompress the contents of the zip file in a directory `C:\sai`. We will work on this assumption.
 
 You will find three useful executables inside the zip file:
-* `leelaz.exe` is the main program with SAI engine for 19x19 games
-* `leelaz9x9.exe` is the same, compiled for 9x9 games
+* `sai.exe` is the main program with SAI engine for 19x19 games
+* `sai9x9.exe` is the same, compiled for 9x9 games
 * `autogtp.exe` is the client which is used for contributing to the distributed effort
 
 These programs can be called by the command line. To access the command line run the `cmd` program that comes with Windows and at the command prompt give the commands
@@ -21,7 +21,7 @@ These programs can be called by the command line. To access the command line run
 
 Now you should be in the correct directory, and for example invoking
 
-    leelaz --help
+    sai --help
 
 should show SAI help.
 
@@ -29,7 +29,7 @@ From here you can play from a text interface. For example invoking the script `s
 
 If you want to play a 19x19 game, you should download some network from the [SAI page](http://sai.unich.it/), put it in the same directory `C:\sai` and then call the main program with suitable options. For example
 
-    leelaz -w <yournetworkfile>.gz --noponder -p 0 -v 1000
+    sai -w <yournetworkfile>.gz --noponder -p 0 -v 1000
 
 Then you will have to learn to play with a [[text interface|Playing with a text interface]] or to [[add SAI engine|Adding SAI engine to GUI program]] to [Sabaki](https://sabaki.yichuanshen.de/) or similar GUI.
 
@@ -77,11 +77,11 @@ or you may want to compile for CPU only, by adding near the beginning a line
 
        cmake --build .
 
-Finally, you will find `leelaz` executable in `sai/build` and `autogtp` executable in `sai/build/autogtp`
+Finally, you will find `sai` executable in `sai/build` and `autogtp` executable in `sai/build/autogtp`
 
 The tests are also compiled, but they should not work for SAI. To test the program, try
 
-       ./leelaz --help
+       ./sai --help
 
 This should show SAI help.
 
@@ -89,7 +89,7 @@ From here you can play from a text interface.
 
 If you want to play a 19x19 game, you should download some network from the [SAI page](http://sai.unich.it/), put it in the same directory `sai/build` and then call the main program with suitable options. For example
 
-    ./leelaz -w <yournetworkfile>.gz --noponder -p 0 -v 1000
+    ./sai -w <yournetworkfile>.gz --noponder -p 0 -v 1000
 
 If you want to play a 9x9 game, a strong network is available [here](http://sai.unich.it/networks/94619dea457de054503cec030269ce842c47055ba51e96db8fee841dfbaf05f9.gz) and remember that you have to compile SAI with modified config file.
 
@@ -111,7 +111,7 @@ brew install boost cmake zlib
 # Use a stand alone build directory to keep source dir clean
 mkdir build && cd build
 
-# Compile leelaz and autogtp in build subdirectory with cmake
+# Compile sai and autogtp in build subdirectory with cmake
 cmake ..
 cmake --build .
 ```
