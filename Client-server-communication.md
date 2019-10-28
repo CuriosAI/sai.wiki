@@ -1,6 +1,6 @@
 The client program is `autogtp`. When launched, it will connect to SAI server, get a task to do ([[self-play or match games|Contributing#contributed-games]]) and start playing games. At the end of each game, the client will upload the game data to the server and start a new task.
 
-To play these games, the client will download the needed networks (these will be the large `.gz` files in the `networks` subdirectory), and repeatedly execute SAI main program, `leelaz`.
+To play these games, the client will download the needed networks (these will be the large `.gz` files in the `networks` subdirectory), and repeatedly execute SAI main program, `sai`.
 
 For the client to work properly, you need [[credentials|Client registration]], which must be supplied to it, and which are checked when getting a task and when uploading games data. If you see an error from `autogtp`, in particular if you get
 
@@ -16,7 +16,7 @@ The client program `autogtp` may be used from the command line. `autogtp --help`
 
 Under Windows, this can be done smoothly simply running the script `sai.hta` included inside the zip file. (It might ask you authorization for this operation; if so please grant it.)
 
-Under Linux and macOS, you must be sure that `leelaz` executable location is included in the `PATH` environment variable, or that it is in the same directory from where you are launching `autogtp`.
+Under Linux and macOS, you must be sure that `sai` executable location is included in the `PATH` environment variable, or that it is in the same directory from where you are launching `autogtp`.
 
 **How to stop**
 
@@ -38,4 +38,4 @@ It may be difficult to tell if you are providing more or less games per unit of 
 
 ![243 ms/move](http://frmor.net/downloads/Untitled.png)
 
-Beware! During match games the performance is different (and worst) than during self-play games, because `autogtp` needs to use two instances of `leelaz` for each game.
+Beware! During match games the performance is different (and worst) than during self-play games, because `autogtp` needs to use two instances of `sai` for each game.
