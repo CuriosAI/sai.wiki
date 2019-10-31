@@ -16,7 +16,7 @@ The cycle is as follows.
 
 1. `gen=0`, `current_net=random`, `n=1`;
 2. `current_net` plays **2560** whole self-play games, with variable komi, distributed according to `current_net` [[evaluation|Evaluation of fair komi]];
-3. `current_net` starts playing **[[branches]]** of self-play games, from random positions of previous games;
+3. `current_net` starts playing **[[branches|Branching games]]** of self-play games, from random positions of previous games;
 4. when the game count reaches **3072** self-play games, **training starts**, based on the self-plays games of the last `n` generations;
 5. during training, a variable number of **candidate networks** are generated (currently, 10 networks at 2000 training steps one from the other);
 6. as soon as candidates are available, **promotion matches** are added between the new candidate networks and `current_net`. These matches can be identified because they are **50** games long;
