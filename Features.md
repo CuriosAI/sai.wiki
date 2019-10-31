@@ -31,3 +31,7 @@ SAI networks use advanced features: namely planes with chains size and chains li
 ### Symmetries exploitation
 
 If you use the command-line flag `--nrsymm`, SAI will pool together equivalent moves in symmetric positions, to get a deeper exploration of the tree, then choosing the move on the "polite" eights of the board if possible. The command-line flag `--symm` is the same, but the chosen move is random instead than polite.
+
+### Rich comments in self-plays
+
+There is a quick description [here](https://github.com/leela-zero/leela-zero/commit/294285a57279a9e9d6403ba25f86cf6ced2c059a)
