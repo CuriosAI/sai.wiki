@@ -12,6 +12,8 @@ In AlphaZero paper there is no gating: **training is continuous**, on a moving b
 
 In our experimental runs with 7x7 and 9x9 SAI, we saw that the second approach is indeed quite robust, even if without gating some oscillations of strength can be observed. In the end we settled with something in between: we follow AlphaZero approach, but at each step we train a small number of networks and **promote the one that performs best** against the previously playing network, even if the wins are less than 50%. These promotion matches consist of a small number of games, much less than 400; in fact the aim is not to choose the best candidate, but just to avoid the very bad ones, to ensure robustness.
 
+## SAI pipeline
+
 SAI pipeline cycle is faster than AlphaZero, because we don't have huge resources, and we want to be as efficient as possible, by doing smaller intermediate steps, while checking progress.
 
 The cycle is as follows.
