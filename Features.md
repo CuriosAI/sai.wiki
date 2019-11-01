@@ -34,4 +34,4 @@ If you use the command-line flag `--nrsymm`, SAI will pool together equivalent m
 
 ### Rich comments in self-plays
 
-There is a quick description [here](https://github.com/leela-zero/leela-zero/commit/294285a57279a9e9d6403ba25f86cf6ced2c059a)
+There is a quick description [here](https://github.com/sai-dev/sai/issues/13)
