@@ -22,7 +22,7 @@ If you set x=0.5, y=0 (the default), then the agent will average the win-rate be
 
 ### No history
 
-SAI networks are estimate policy and value using just the current board position. AlphaGo Zero and Leela Zero on the other hand use the last 8 positions. This way SAI could never get the habit of answering locally to a move, unless this is the largest move on the board. Of course SAI knows if a move is forbidden by the ko state.
+SAI networks estimate policy and value using just the current board position. AlphaGo Zero and Leela Zero on the other hand use the last 8 positions. This way SAI could never get the habit of answering locally to a move, unless this is the largest move on the board. Of course SAI knows if a move is forbidden by the ko state.
 
 ### Advanced features
 
