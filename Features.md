@@ -6,7 +6,7 @@ SAI can play with any komi value. Just use the `--komi k` command-line option or
 
 ### Sensible agents
 
-SAI networks can estimate the score difference and how much the game is settled. This information can be used in many ways to get an program that plays with improved understanding of the game.
+SAI networks can estimate the score difference and how much the game is settled. This information can be used in many ways to get a program that plays with improved understanding of the game.
 
 We encourage people to write their own agents/algorithms that use SAI value head, but for now SAI is shipped with a basic family of agents that you can already use. These agents are controlled by two command-line arguments:
 
