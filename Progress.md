@@ -17,11 +17,11 @@ The cycle is as follows.
 1. `gen=0`, `current_net=random`, `n=1`;
 2. `current_net` plays **2560** whole self-play games, with variable komi, distributed according to `current_net` [[evaluation|Evaluation of fair komi]];
 3. `current_net` starts playing **[[branches|Branching games]]** of self-play games, from random positions of previous games;
-4. when the game count reaches **3072** self-play games, **training starts**, based on the self-plays games of the last `n` generations;
+4. when the game count reaches **2560** self-play games, **training starts**, based on the self-plays games of the last `n` generations;
 5. during training, a variable number of **candidate networks** are generated (currently, 10 networks at 2000 training steps one from the other);
 6. as soon as candidates are available, **promotion matches** are added between the new candidate networks and `current_net`. These matches can be identified because they are **50** games long;
 7. when promotion matches end, the best candidate network is identified; denote it by `chosen_net`;
-8. `current_net` finishes playing branches of self-play games until count reaches **3840**;
+8. `current_net` finishes playing branches of self-play games until count reaches **5120**;
 9. **reference matches** are added between several recent networks (the ones promoted at generations `gen-k`, with `k` in `{1, 2, 5, 8, 11}`) and `chosen_net`, to get a more precise evaluation of `chosen_net` Elo. These matches can be identified because they are **40** games long;
 10. if `gen` is a multiple of 4, **panel matches** are added between the 16 networks in the [[panel|Panel of reference networks]] and `chosen_net`, again to get an even more precise evaluation of `chosen_net` Elo. These matches can be identified because they are **30** games long;
 11. `gen++`, `current_net=chosen_net`, if [[reasonable|Generations for training]] then `n++`;
