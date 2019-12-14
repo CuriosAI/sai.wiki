@@ -4,9 +4,9 @@ Leela Zero is based on AlphaGo Zero paper, while SAI follows a modification of w
 
 The main difference is that in AlphaGo Zero paper and in Leela Zero project, there is **gating**, meaning that a newly trained network is promoted to **best network** and hence to do self-play games, only if there is some statistical evidence that it is an improvement over the previous one. To be more precise, a 400-games match is performed, and if the wins are at least 55% (a 2σ deviation from fair coin tossing), then the net is immediately promoted.
 
-In AlphaZero paper there is no gating: **training is continuous**, on a moving buffer of 250000 games, and every 1000 training steps a new network is produced, immediately promoted, and put to play 25000 games.
+In AlphaZero paper there is no gating: **training is continuous**, on a moving buffer of 1 million games, and every 1000 training steps a new network is produced, immediately promoted, and put to play 200k games.
 
-In our experimental runs with 7x7 and 9x9 SAI, we saw that the second approach is indeed quite robust, even if without gating some oscillations of strength can be observed. In the end we settled with something in between: we follow AlphaZero approach, but at each step we train a small number of networks and **promote the one that performs best** against the previously playing network, even if the wins are less than 50%. These promotion matches consist of a small number of games, much less than 400; in fact the aim is not to choose the best candidate, but just to avoid the very bad ones, to ensure robustness.
+In our experimental runs with 7x7 and 9x9 SAI, we saw that the second approach is indeed quite robust, even if without gating some oscillations of strength can be observed. In the end we settled with something in between: we follow AlphaZero approach, but at each generation we train a small number of networks and **promote the one that performs best** against the previously playing network, even if the wins are less than 50%. These promotion matches consist of a small number of games, much less than 400; in fact the aim is not to choose the best candidate, but just to avoid the very bad ones, to ensure robustness.
 
 ## SAI pipeline
 
