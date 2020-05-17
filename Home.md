@@ -2,7 +2,7 @@ Welcome to the sai wiki!
 
 Here you will find information about everything.
 
-* [[Installation]]
-* [[Contributing]]
+* [[How to play]]
+* [[How to contribute]]
 * [[Progress]]
 * [[Features]]
