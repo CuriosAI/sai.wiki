@@ -19,5 +19,5 @@ The matches are visible by following each one of the links "VS" in the "Test Mat
 
 To help us you will need to 
 1. get [[credentials|Client registration]] for your computer(s),
-2. [[install|How to install]] the program,
+2. [[install|How to play]] the program,
 3. start the [[client|Client-server communication]]
