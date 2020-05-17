@@ -16,7 +16,7 @@ You should decompress the zip file you downloaded in a dedicated directory and t
 * `autogtp.exe`: the client used for [contributing](https://github.com/sai-dev/sai/wiki/How-to-contribute) to the distributed effort.
 
 # Windows: compiling SAI
-The following is step-by-step guide for compiling SAI on Windows 10. 
+The following is step-by-step guide for compiling SAI, tested on Windows 10. 
 1. Download the installer for Visual Studio 2019 Community Edition.
 2. Using the Visual Studio Installer select "Desktop development with C++" from the Workloads tab and "Windows Universal CRT SDK" and "Windows 10 SDK" from Individual Components (taken from https://lifein19x19.com/viewtopic.php?f=18&t=16582).
 3. Install Qt from https://www.qt.io/: use "Downloads for open source users" and choose the Qt online installer.
