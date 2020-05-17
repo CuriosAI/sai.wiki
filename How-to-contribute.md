@@ -1,6 +1,6 @@
 [SAI](http://sai.unich.it/), like [Leela-Zero](http://zero.sjeng.org/), is a distributed effort to train a strong 19x19 Go engine. The learning procedure is based on alternating two steps:
-1. use the current network to play many games
-2. use the latest games to train a better network
+1. use the current network to play many games;
+2. use the latest games to train a better network.
 
 The first one is the resource-critical step, so we want to do it in a distributed fashion, on as many computers as possible. Step 2 is done on our server and it is not the critical part.
 
