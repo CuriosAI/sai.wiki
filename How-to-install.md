@@ -1,7 +1,7 @@
 SAI is a Go engine based on Leela Zero, so everything about installation should be really similar to the father project and you can always have a look [there](https://github.com/leela-zero/leela-zero) to get a better understanding.
 
-# Windows: use provided binaries
-We provide Windows executables at the [releases](https://github.com/sai-dev/sai/releases/) page. Please note that if you want the very last version of SAI you need to [compile it](https://github.com/sai-dev/sai/wiki/How-to-install#Windows:_compile).
+# Windows: binaries
+We provide Windows executables at the [releases](https://github.com/sai-dev/sai/releases/) page. Please note that if you want the very last version of SAI you need to [compile it](https://github.com/sai-dev/sai/wiki/How-to-install).
 
  Ignore the source code files and download either the GPU or the CPU version according to your hardware. The GPU version requires a graphic card and working openCL drivers. If you have a NVIDIA or AMD graphic card with recent drivers installed, you should be ok. If you have an integrated graphics chipset, such as Intel HD Graphics, you may try the GPU version, but it may happen that the CPU version is faster.
 
@@ -16,6 +16,7 @@ You should decompress the zip file you downloaded in a dedicated directory and t
 * `autogtp.exe`: the client used for [contributing](https://github.com/sai-dev/sai/wiki/How-to-contribute) to the distributed effort.
 
 # Windows: compiling SAI
+The following is step-by-step guide for compiling SAI on Windows 10. 
 1. Download the installer for Visual Studio 2019 Community Edition.
 2. Using the Visual Studio Installer select "Desktop development with C++" from the Workloads tab and "Windows Universal CRT SDK" and "Windows 10 SDK" from Individual Components (taken from https://lifein19x19.com/viewtopic.php?f=18&t=16582).
 3. Install Qt from https://www.qt.io/: use "Downloads for open source users" and choose the Qt online installer.
@@ -29,14 +30,14 @@ You should decompress the zip file you downloaded in a dedicated directory and t
        cd sai
        git submodule update --init --recursive
 
-9. From the zip file in the [releases](https://github.com/sai-dev/sai/releases/), copy msys-gcc_s-1.dll, msys-2.0.dll, curl.exe and gzip.exe into sai/msvc folder.
-10. Double-click the leela-zero2019.sln file, and open it with Microsoft Visual Studio 2019.
+9. From the zip file in the [releases](https://github.com/sai-dev/sai/releases/), copy `msys-gcc_s-1.dll`, `msys-2.0.dll`, `curl.exe` and `gzip.exe` into `sai/msvc` folder.
+10. Double-click the `leela-zero2019.sln` file, and open it with Microsoft Visual Studio 2019.
 11. In the main VS2019 window, change from "Debug" to "Release" and from "Win32" to "x64".
 12. From the tab "Extensions" choose "Qt VS Tools"->"Qt Options".
-13. In the tab "Qt Versions" you should have at least one path. If not, use the "Add" button and select the path "C:\Qt\5.14.2\msvc2017_64" for a default Qt 5.14.2 installation. Please notice that 2017 instead of 2019 is correct.
+13. In the tab "Qt Versions" you should have at least one path. If not, use the "Add" button and select the path `C:\Qt\5.14.2\msvc2017_64` for a default Qt 5.14.2 installation. Please notice that 2017 instead of 2019 is correct.
 14. From the window on the right, right-click on "Solution 'leela-zero2019' and choose "Build Solution".
-15. Change the cmd prompt path to include the folder "sai\msvc\VS2019\x64\Release", where the .exe have been built.
-16. double click on sai.hta in msvc folder, fill with your credentials and run!
+15. Change the cmd prompt path to include the folder `sai\msvc\VS2019\x64\Release`, where the .exe have been built.
+16. double click on `sai.hta` in msvc folder, fill with your credentials and run!
 
 # Linux
 We do not provide Linux binaries; instead you will have to compile them on your own.
