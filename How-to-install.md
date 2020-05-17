@@ -1,16 +1,21 @@
 SAI is a Go engine based on Leela Zero, so everything about installation should be really similar to the father project and you can always have a look [there](https://github.com/leela-zero/leela-zero) to get a better understanding.
 
-# Windows
-We provide some Windows executables at the [releases](https://github.com/sai-dev/sai/releases/) page. Ignore the source code files and download either the GPU or the CPU version according to your hardware. The GPU version requires a graphic card and working openCL drivers. If you have a NVIDIA or AMD graphic card with recent drivers installed, you should be ok. If you have an integrated graphics chipset, such as Intel HD Graphics, you may try the GPU version, but it may happen that the CPU version is faster.
+# Windows: use provided binaries
+We provide Windows executables at the [releases](https://github.com/sai-dev/sai/releases/) page. Please note that if you want the very last version of SAI you need to [compile it](https://github.com/sai-dev/sai/wiki/How-to-install#Windows).
+
+ Ignore the source code files and download either the GPU or the CPU version according to your hardware. The GPU version requires a graphic card and working openCL drivers. If you have a NVIDIA or AMD graphic card with recent drivers installed, you should be ok. If you have an integrated graphics chipset, such as Intel HD Graphics, you may try the GPU version, but it may happen that the CPU version is faster.
 
 We tested SAI on Windows 7, Windows 8.1 and Windows 10 without problems.
 
-The executables are inside zip files, together with the required libraries, a strong network for 9x9 SAI and some small scripts for your ease.
+The executables are inside zip files, together with: the required libraries; a strong network for 9x9 SAI; some small scripts for your ease.
 
 You should decompress the zip file you downloaded in a dedicated directory and take note of its path. If are not an expert user, maybe the easiest way is to decompress the contents of the zip file in a directory `C:\sai`. After doing that, you will find three useful executables in `C:\sai`:
-* `sai.exe` is the main program with SAI engine for 19x19 games
-* `sai9x9.exe` is the same, compiled for 9x9 games
-* `autogtp.exe` is the client which is used for contributing to the distributed effort
+* `sai.exe`: the main program with SAI engine for 19x19 games;
+* `sai.hta`: a GUI to launch sai.exe;
+* `sai9x9.exe`: the main program with SAI engine for 9x9 games;
+* `autogtp.exe`: the client used for [contributing](https://github.com/sai-dev/sai/wiki/How-to-contribute) to the distributed effort.
+
+# Windows
 
 # Linux
 We do not provide Linux binaries; instead you will have to compile them on your own.
