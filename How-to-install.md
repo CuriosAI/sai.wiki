@@ -1,7 +1,7 @@
 SAI is a Go engine based on Leela Zero, so everything about installation should be really similar to the father project and you can always have a look [there](https://github.com/leela-zero/leela-zero) to get a better understanding.
 
 # Windows: use provided binaries
-We provide Windows executables at the [releases](https://github.com/sai-dev/sai/releases/) page. Please note that if you want the very last version of SAI you need to [compile it](https://github.com/sai-dev/sai/wiki/How-to-install#Windows: compile).
+We provide Windows executables at the [releases](https://github.com/sai-dev/sai/releases/) page. Please note that if you want the very last version of SAI you need to [compile it](https://github.com/sai-dev/sai/wiki/How-to-install#Windows:_compile).
 
  Ignore the source code files and download either the GPU or the CPU version according to your hardware. The GPU version requires a graphic card and working openCL drivers. If you have a NVIDIA or AMD graphic card with recent drivers installed, you should be ok. If you have an integrated graphics chipset, such as Intel HD Graphics, you may try the GPU version, but it may happen that the CPU version is faster.
 
