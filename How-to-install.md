@@ -37,7 +37,6 @@ The following is step-by-step guide for compiling SAI, tested on Windows 10.
 13. In the tab "Qt Versions" you should have at least one path. If not, use the "Add" button and select the path `C:\Qt\5.14.2\msvc2017_64` for a default Qt 5.14.2 installation. Please notice that 2017 instead of 2019 is correct.
 14. From the window on the right, right-click on "Solution 'leela-zero2019' and choose "Build Solution".
 15. Change the cmd prompt path to include the folder `sai\msvc\VS2019\x64\Release`, where the .exe have been built.
-16. double click on `sai.hta` in msvc folder, fill with your credentials and run!
 
 # Linux
 We do not provide Linux binaries; instead you will have to compile them on your own.
