@@ -15,7 +15,28 @@ You should decompress the zip file you downloaded in a dedicated directory and t
 * `sai9x9.exe`: the main program with SAI engine for 9x9 games;
 * `autogtp.exe`: the client used for [contributing](https://github.com/sai-dev/sai/wiki/How-to-contribute) to the distributed effort.
 
-# Windows: compile
+# Windows: compiling SAI
+1. Download the installer for Visual Studio 2019 Community Edition.
+2. Using the Visual Studio Installer select "Desktop development with C++" from the Workloads tab and "Windows Universal CRT SDK" and "Windows 10 SDK" from Individual Components (taken from https://lifein19x19.com/viewtopic.php?f=18&t=16582).
+3. Install Qt from https://www.qt.io/: use "Downloads for open source users" and choose the Qt online installer.
+4. From the Qt online installer you can create a Qt account. Do it, and confirm your email.
+5. Log in with your brand new Qt credentials and accept the GPL license.
+6. From the window "Select Components" select at least one of the Qt versions: at the time of writing (April 2020), I have chosen the last version 5.14.2 - around 36GB disk space required!
+7. Install "Git for Windows" from https://gitforwindows.org/, and run the Git bash shell.
+8. Clone github SAI repository and its submodules with:
+
+       git clone https://github.com/sai-dev/sai.git
+       cd sai
+       git submodule update --init --recursive
+
+9. From the zip file in the [releases](https://github.com/sai-dev/sai/releases/), copy msys-gcc_s-1.dll, msys-2.0.dll, curl.exe and gzip.exe into sai/msvc folder.
+10. Double-click the leela-zero2019.sln file, and open it with Microsoft Visual Studio 2019.
+11. In the main VS2019 window, change from "Debug" to "Release" and from "Win32" to "x64".
+12. From the tab "Extensions" choose "Qt VS Tools"->"Qt Options".
+13. In the tab "Qt Versions" you should have at least one path. If not, use the "Add" button and select the path "C:\Qt\5.14.2\msvc2017_64" for a default Qt 5.14.2 installation. Please notice that 2017 instead of 2019 is correct.
+14. From the window on the right, right-click on "Solution 'leela-zero2019' and choose "Build Solution".
+15. Change the cmd prompt path to include the folder "sai\msvc\VS2019\x64\Release", where the .exe have been built.
+16. double click on sai.hta in msvc folder, fill with your credentials and run!
 
 # Linux
 We do not provide Linux binaries; instead you will have to compile them on your own.
