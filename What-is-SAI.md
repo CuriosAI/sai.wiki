@@ -1,4 +1,4 @@
-SAI is a variable-komi fork of [Leela Zero](https://github.com/leela-zero/leela-zero), a Go AI software trained from 'zero', that is, without human provided knowledge. Leela Zero is a open source implementation of [AlphaGo Zero](https://deepmind.com/blog/article/alphago-zero-starting-scratch).
+SAI is a variable-komi fork of [Leela Zero](https://github.com/leela-zero/leela-zero), a Go AI software trained from 'zero', that is, without human provided knowledge. Leela Zero is an open source implementation of [AlphaGo Zero](https://deepmind.com/blog/article/alphago-zero-starting-scratch).
 
 More precisely, SAI started from Leela Zero 0.17 + [AutoGTP](https://github.com/leela-zero/leela-zero/tree/next/autogtp) 18. Thus, SAI and Leela Zero share many similarities, but SAI brings its own specific features and things as compared to Leela Zero. Some of them are:
 - support for any komi;
