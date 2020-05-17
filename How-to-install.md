@@ -9,7 +9,7 @@ We tested SAI on Windows 7, Windows 8.1 and Windows 10 without problems.
 
 The executables are inside zip files, together with: the required libraries; a strong network for 9x9 SAI; some small scripts for your ease.
 
-You should decompress the zip file you downloaded in a dedicated directory and take note of its path. If are not an expert user, maybe the easiest way is to decompress the contents of the zip file in a directory `C:\sai`. After doing that, you will find three useful executables in `C:\sai`:
+You should decompress the zip file you downloaded in a dedicated directory and take note of its path. If are not an expert user, maybe the easiest way is to decompress the contents of the zip file in a directory `C:\sai`. After doing that, you will find four useful executables in `C:\sai`:
 * `sai.exe`: the main program with SAI engine for 19x19 games;
 * `sai.hta`: a GUI to launch sai.exe;
 * `sai9x9.exe`: the main program with SAI engine for 9x9 games;
