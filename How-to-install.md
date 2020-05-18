@@ -39,7 +39,7 @@ The following is step-by-step guide for compiling SAI, tested on Windows 10.
 15. Change the cmd prompt path to include the folder `sai\msvc\VS2019\x64\Release`, where the .exe have been built.
 
 # Linux
-We do not provide Linux binaries; instead you will have to compile them on your own.
+We do not provide Linux binaries; instead you will have to compile them on your own. In the following, a step-by-step guide for Ubuntu-like distributions.
 
 1. Update and upgrade your installation
 
