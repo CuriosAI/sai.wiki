@@ -9,4 +9,4 @@ For details on how SAI works, the relevant papers are:
 - [SAI7x7](https://arxiv.org/abs/1809.03928)
 - [SAI9x9](https://arxiv.org/abs/1905.10863)
 
-SAI server, used for [contributing](https://github.com/sai-dev/sai/wiki/How-to-contribute), is currently running [here](http://sai.unich.it/), on resources provided by Chieti-Pescara University.
+SAI server, used for [[contributing|How to contribute]], is currently running [here](http://sai.unich.it/), on resources provided by Chieti-Pescara University.
