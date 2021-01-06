@@ -61,7 +61,7 @@ If the output gives no OpenCL platform then either you don't have a GPU or you g
 
 4. Install build dependencies. The second line only if you have OpenCL working
 
-       sudo apt install libboost-dev libboost-program-options-dev libboost-filesystem-dev zlib1g-dev
+       sudo apt install libboost-dev libboost-program-options-dev libboost-filesystem-dev zlib1g-dev libqt5opengl5-dev
        sudo apt install opencl-headers ocl-icd-libopencl1 ocl-icd-opencl-dev
 
 5. Prepare compiling directory and makefile
