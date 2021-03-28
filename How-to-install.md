@@ -70,13 +70,13 @@ If the output gives no OpenCL platform then either you don't have a GPU or you g
        cd build
        cmake ..
 
+   If you may want to compile for CPU only, replace the last command with
+
+       cmake .. -DUSE_CPU_ONLY=1
+
 6. Possibly edit the configuration file `sai/src/config.h` with a text editor of your like. You may want to compile with a different board size, by modifying the line
 
           static constexpr auto BOARD_SIZE = 19;
-
-or you may want to compile for CPU only, by adding near the beginning a line
-
-          #define USE_CPU_ONLY
 
 7. Start the compiling process
 
